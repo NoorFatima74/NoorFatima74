@@ -2,7 +2,7 @@
 
 # 👋 Hey, I'm Noor Fatima
 
-### 💻 Computer Science Student | Aspiring Full-Stack Developer
+### 💻 Computer Science Student | Full-Stack Developer
 
 *Building practical applications, exploring AI, and turning ideas into code.*
 
