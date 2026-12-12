@@ -15,14 +15,14 @@
 ### 🖥️ `whoami` — About Me
 
 ```yaml
-name: Noor Fatima
-education: BS Computer Science
-university: NUML Lahore
-current_focus:
+Name: Noor Fatima
+Education: BS Computer Science
+University: NUML Lahore
+Current_focus:
   - Full-Stack Development
   - Backend Engineering
   - AI & Machine Learning
-interests:
+Interests:
   - Building real-world applications
   - AI integration
   - Problem Solving
